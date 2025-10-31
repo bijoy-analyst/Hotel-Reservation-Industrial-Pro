@@ -1,4 +1,5 @@
 # 🏨 Hotel Reservation Dashboard | Power BI Project (2024)
+![Dashboard Preview](https://github.com/bijoy-analyst/Hotel-Reservation-Industrial-Pro/blob/main/Hotel%20Reservation%20project.png)
 
 ## 📘 Project Overview
 This Power BI project analyzes **hotel reservation performance for September 2024**, highlighting revenue trends, booking behavior, and customer payment insights.  
